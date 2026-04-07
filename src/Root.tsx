@@ -2,10 +2,24 @@ import { Composition } from "remotion";
 import { BRollOverlay } from "./compositions/BRollOverlay";
 import { KineticText } from "./compositions/KineticText";
 import { CinematicShort } from "./compositions/CinematicShort";
+import { FullDemo } from "./compositions/FullDemo";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      {/* FULL DEMO — all 5 B-roll effects combined */}
+      <Composition
+        id="FullDemo"
+        component={FullDemo}
+        durationInFrames={44 * 30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          videoSrc: "/public/input-short.mp4",
+        }}
+      />
+
       {/* Main production composition — brand-compliant cinematic shorts */}
       <Composition
         id="CinematicShort"
