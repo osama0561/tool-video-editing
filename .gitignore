@@ -1,0 +1,6 @@
+node_modules/
+out/
+dist/
+public/input-short.mp4
+public/broll-*.mp4
+.DS_Store
