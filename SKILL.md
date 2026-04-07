@@ -42,10 +42,14 @@ These colors must appear consistently. Never use bright neon, pure white (#FFF),
 - **Cinematic motion**: Smooth, intentional movements. No jerky cuts. No flashy YouTube-bro transitions.
 
 ### Typography On Screen
+- **CRITICAL: The video already has voice-to-text subtitles baked in. Text overlays must NEVER repeat what the speaker is saying.** Instead, text overlays show the CONCEPT, the KEY IDEA, the takeaway — the thing you're trying to help the viewer understand. Examples:
+  - Speaker says "this tool saves you 3 hours per day" → overlay shows "٣ ساعات يومياً" or "توفير الوقت" (the concept, not the sentence)
+  - Speaker explains a workflow → overlay shows the workflow NAME or a single keyword
+  - Speaker lists benefits → overlay shows an icon + one-word label per benefit
 - Text should be **clean, not bold**. Use regular or medium weight. Never extra-bold or all-caps unless it's a single keyword for emphasis.
-- Maximum 6-8 words on screen at once. If a sentence is longer, split it across multiple frames.
-- Text position: lower third (safe zone) or centered. Never randomly placed.
-- Text animation: gentle fade-in + slight upward drift (5-10px over 0.3s). No bouncing, spinning, or shaking.
+- Maximum 4-5 words on screen at once. Shorter is better. One keyword is often enough.
+- Text position: **always centered** in the frame. Never lower-third (subtitles are already there). Never randomly placed.
+- Text animation: gentle fade-in + slight upward drift (5-10px over 0.3s). **No sudden pops, no bouncing, no spinning, no shaking.**
 - Arabic text: always RTL, always Tajawal font, always properly spaced.
 - When showing English tech terms inside Arabic sentences, keep them in English — don't transliterate.
 

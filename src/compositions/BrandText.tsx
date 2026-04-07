@@ -23,7 +23,7 @@ export const BrandText: React.FC<BrandTextProps> = ({
   animation = "fade-drift",
   durationFrames,
   fontSize = BRAND.text.sizeTitle,
-  position = "center",
+  position = "center", // Always center — subtitles already occupy lower-third
   showBackground = true,
 }) => {
   const frame = useCurrentFrame();
